@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="hi-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagannath Rath Yatra Wishes</title>
+    <style>
+        /* --- Religious Theme and Styling --- */
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #4a0e0e;
+            background-image: radial-gradient(circle, rgba(255, 215, 0, 0.1) 10%, transparent 11%),
+                              radial-gradient(circle, rgba(255, 215, 0, 0.1) 10%, transparent 11%);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column; /* Added for ad placement */
+            justify-content: flex-start; /* Changed for top alignment */
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* --- NEW: Ad Placeholder Styles --- */
+        .ad-placeholder {
+            background-color: #e0e0e0;
+            border: 1px dashed #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 14px;
+            font-family: sans-serif;
+            text-align: center;
+            margin: 15px auto;
+        }
+        #top-banner-ad {
+            width: 320px;
+            height: 50px;
+        }
+        #bottom-native-ad {
+            width: 90%;
+            max-width: 500px;
+            min-height: 120px;
+            padding: 10px;
+        }
+        /* --- END: Ad Placeholder Styles --- */
+
+
+        .container {
+            background-color: #FFF8E1;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.5), 0 0 15px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            border: 8px double #FFD700;
+            position: relative;
+            z-index: 10;
+            margin: 0; /* Removed top/bottom margin to rely on ad spacing */
+        }
+
+        #greetingMessage h1 {
+            font-size: 2.6em; 
+            color: #D32F2F;
+            margin: 0 0 15px 0;
+            line-height: 1.3;
+            font-family: 'Times New Roman', Times, serif;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        #greetingMessage h1 .sender-name {
+            color: #FF6F00;
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+        
+        @keyframes fadeInZoom {
+            from { opacity: 0; transform: scale(0.7); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .animated-greeting {
+            animation: fadeInZoom 1.5s ease-out;
+        }
+
+        #mainImage {
+            max-width: 100%; height: auto; border-radius: 15px;
+            margin-bottom: 25px; border: 3px solid #FFD700;
+        }
+
+        .form-container {
+            background-color: rgba(255, 224, 178, 0.3); padding: 20px;
+            border-radius: 10px; border: 1px dashed #FF9933;
+        }
+        
+        .form-container h2 { font-size: 1.6em; color: #4E342E; margin-top: 0; }
+        #nameInput {
+            width: calc(100% - 24px); padding: 12px; margin-bottom: 12px;
+            border: 1px solid #FFCC80; border-radius: 8px; font-size: 1em;
+        }
+
+        #generateBtn {
+            background: #25D366;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        #generateBtn:hover {
+            transform: translateY(-2px);
+            background-color: #128C7E;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+        
+        #whatsapp-icon {
+            width: 24px;
+            height: 24px;
+            fill: white;
+        }
+        
+        #celebration-effect-container {
+            position: fixed; top: 0; left: 0; width: 100%;
+            height: 100%; pointer-events: none; z-index: 5;
+        }
+        .particle {
+            position: absolute; border-radius: 50%;
+            transition: transform 1s cubic-bezier(0.1, 0.8, 0.7, 1), opacity 1s linear;
+        }
+
+        @media (max-width: 600px) {
+            body { align-items: center; } /* Keeps content centered */
+            .container { padding: 20px; border-width: 5px; }
+            #greetingMessage h1 { font-size: 1.8em; line-height: 1.2; }
+            #greetingMessage h1 .sender-name { font-size: 0.9em; }
+            .form-container h2 { font-size: 1.3em; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="celebration-effect-container"></div>
+
+    <!-- =========== TOP BANNER AD SLOT (320x50) =========== -->
+    <div id="top-banner-ad" class="ad-placeholder">
+        <!-- यहाँ अपना 320x50 बैनर विज्ञापन कोड पेस्ट करें -->
+        Top Banner Ad (320x50)
+    </div>
+    <!-- =================================================== -->
+
+    <div class="container">
+        
+        <div id="greetingMessage"></div>
+        <img src="jagannath.gif" alt="Jagannath Rath Yatra Animation" id="mainImage">
+
+        <div class="form-container">
+            <h2>Apna Naam Likhein aur Wishes Share Karein</h2>
+            <input type="text" id="nameInput" placeholder="Apna naam yahan likhein...">
+            <button id="generateBtn">
+                <svg id="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.8 0-66.3-11.1-92.2-31.2l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-22.5-35.3-34.5-76.4-34.5-118.3 0-97.2 79.1-176.2 176.2-176.2 46.2 0 89.3 18.1 122.7 51.6 33.4 33.4 51.6 76.5 51.6 122.7 0 97.2-79.1 176.2-176.2 176.2zm88.7-111.3c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+                WhatsApp par Bhejein
+            </button>
+        </div>
+    </div>
+
+    <!-- ========= BOTTOM NATIVE BANNER AD SLOT ========= -->
+    <div id="bottom-native-ad" class="ad-placeholder">
+        <!-- यहाँ अपना नेटिव विज्ञापन कोड पेस्ट करें -->
+        Bottom Native Ad
+    </div>
+    <!-- ============================================== -->
+
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        const greetingMessageDiv = document.getElementById('greetingMessage');
+        const nameInput = document.getElementById('nameInput');
+        const generateBtn = document.getElementById('generateBtn');
+        const celebrationContainer = document.getElementById('celebration-effect-container');
+
+        function createExplosion(x, y) {
+            const particleCount = 70; 
+            const colors = ['#FFD700', '#FFC107', '#E62E2D', '#FFFFFF', '#333333'];
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+                particle.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                const size = Math.random() * 5 + 2;
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                const angle = Math.random() * Math.PI * 2;
+                const distance = Math.random() * 150 + 50;
+                const transformX = Math.cos(angle) * distance;
+                const transformY = Math.sin(angle) * distance;
+                celebrationContainer.appendChild(particle);
+                setTimeout(() => {
+                    particle.style.transform = `translate(${transformX}px, ${transformY}px)`;
+                    particle.style.opacity = '0';
+                }, 10);
+                setTimeout(() => { particle.remove(); }, 1000);
+            }
+        }
+
+        function launchCelebrationEffect() {
+            const launchInterval = setInterval(() => {
+                const x = Math.random() * window.innerWidth;
+                const y = Math.random() * window.innerHeight * 0.7;
+                createExplosion(x, y);
+            }, 300); 
+            setTimeout(() => { clearInterval(launchInterval); }, 8000);
+        }
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const senderName = urlParams.get('from');
+
+        if (senderName) {
+            const decodedName = decodeURIComponent(senderName);
+            greetingMessageDiv.innerHTML = `
+                <h1>Rath Yatra ki Shubhkamnayein<span class="sender-name">${decodedName} ki taraf se!</span></h1>
+            `;
+            greetingMessageDiv.classList.add('animated-greeting');
+            launchCelebrationEffect(); 
+        } else {
+             greetingMessageDiv.innerHTML = `<h1>Aapko Jagannath Rath Yatra ki Hardik Shubhkamnayein!</h1>`;
+             greetingMessageDiv.classList.add('animated-greeting');
+        }
+
+        generateBtn.addEventListener('click', function() {
+            const name = nameInput.value.trim();
+            if (name === '') {
+                alert('Please, apna naam likhein.');
+                return;
+            }
+            
+            const encodedName = encodeURIComponent(name);
+            const baseUrl = window.location.origin + window.location.pathname;
+            const newUrl = `${baseUrl}?from=${encodedName}`;
+
+            const whatsappMessage = `🎉 *${name}* ne aapke liye Jagannath Rath Yatra ki shubhkamnayein bheji hain! ✨\n\nWishes dekhne ke liye neeche link par click karein 👇\n\n${newUrl}`;
+            
+            const encodedWhatsappMessage = encodeURIComponent(whatsappMessage);
+            const whatsappUrl = `https://wa.me/?text=${encodedWhatsappMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+    });
+    </script>
+
+</body>
+</html>
